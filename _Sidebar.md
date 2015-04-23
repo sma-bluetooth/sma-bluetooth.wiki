@@ -26,14 +26,14 @@ Please use your real name and a real email address.
 
 The default git push behaviour is inconvenient or dangerous. Without options it will push all matching branches (branches with the same name in the remote and local repository). As above, use --global or run the commands in each repository's checked out directory if you use git for more than just sma-bluetooth.
 
-git config --global --add push.default nothing
+    git config --global --add push.default nothing
 
 The first prevents any unwanted changes.
 
-git config --global --add push.default tracking
+    git config --global --add push.default tracking
 
 This configures git to push only the current branch to it's remote tracking branch. That's useful if local branches don't have exactly the same name as the remote branch.
 
-git push -n should always verified before real pushing. 
+    git push -n should always verified before real pushing. 
 ---
 This was a modified explanation from the Mythtv repo.
